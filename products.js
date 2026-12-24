@@ -811,7 +811,8 @@
       pdSpec = $('pdSpec'), pdImg = $('pdImg'), pdImgCap = $('pdImgCap'),
       pdNote = $('pdNote'), pdAdd = $('pdAdd'), pdAsk = $('pdAsk'), pdInq = $('pdInq'),
       pdSizesBox = $('pdSizes'), pdSizeChips = $('pdSizeChips'),
-      pdSizeCount = $('pdSizeCount'), pdVariant = $('pdVariant');
+      pdSizeCount = $('pdSizeCount'), pdVariant = $('pdVariant'),
+      pdPackRow = $('pdPackRow'), pdPack = $('pdPack');
   var current = null;      /* 열려 있는 카드 */
   var currentItem = null;  /* 카드에서 선택된 규격의 품목 */
 
@@ -827,6 +828,10 @@
     if (pdVariant) {
       pdVariant.hidden = !multi;
       pdVariant.textContent = multi ? p.n : '';
+    }
+    if (pdPackRow) {
+      pdPackRow.hidden = !p.pk;
+      if (pdPack) pdPack.textContent = p.pk ? p.pk + '개' : '';
     }
     var real = !!p.img;
     if (pdInq) {

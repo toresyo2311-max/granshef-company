@@ -1755,6 +1755,7 @@ body.basket-lock{overflow:hidden}
 .size-chip:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
 .pdetail-facts{margin:0;display:flex;flex-direction:column;gap:0}
 .pdetail-facts>div{display:flex;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.pdetail-facts>div[hidden]{display:none}
 .pdetail-facts dt{margin:0;flex:0 0 68px;font-size:12.5px;color:var(--ink-mute)}
 .pdetail-facts dd{margin:0;font-size:13px;color:var(--ink)}
 .pdetail-note{margin:0;font-size:12px;color:var(--ink-mute);line-height:1.7}
