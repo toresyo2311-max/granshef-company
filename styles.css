@@ -2366,3 +2366,87 @@ footer,.site-footer{background:#f5f5f7;color:#555;border-top:1px solid var(--lin
 .fb-call{color:#111}
 .fb-call .fb-k{color:#555}
 .touch .fb-quote,.float-bar .fb-quote:active{background:#111;color:#fff}
+
+/* ===== 2026-12-31: light contrast pass 2 — 남은 다크 테마 글자색 전수 반전 ===== */
+/* CTA 밴드 */
+.cta-band-copy strong{color:#111}
+.cta-band-copy span{color:#444}
+.btn-band{background:#111;color:#fff;border-color:#111}
+.btn-band:hover{background:#000;border-color:#000;color:#fff}
+.cta-band .btn-primary{background:#111;color:#fff}
+.cta-band .btn-primary:hover{background:#000;color:#fff}
+
+/* 인증 */
+.cert{color:#111}
+.cert-k{color:#555}
+.cert strong{color:#111}
+.cert span:last-child{color:#555}
+
+/* 문의 연락처 */
+.contact-tel .muted{color:#555}
+.contact-tel strong{color:#111}
+.contact-tel:hover strong{color:#000}
+.contact-mail .muted{color:#555}
+.contact-mail a{color:#111;border-bottom-color:rgba(0,0,0,.35)}
+.contact-mail a:hover{color:#000;border-color:#000}
+.mail-note{color:#555}
+
+/* 문의 폼 라벨·체크·마크 */
+.field>span{color:#333}
+.field>span em{color:#111}
+.check,.check span,.check strong{color:#333}
+.check a{color:#111;text-decoration:underline}
+.check-help{color:#555}
+.check-help a{color:#333}
+.check-help a:hover{color:#000}
+.check input{background:#fff;border:1px solid rgba(0,0,0,.35)}
+.check input:checked{background:#111;border-color:#111}
+.check input:checked::after{border-color:#fff}
+.opt-mark{color:#444;border-color:rgba(0,0,0,.3)}
+.req-mark{color:#fff;background:#111}
+.consent-sum{color:#555}
+.inquiry .btn-primary{background:#111;color:#fff}
+.inquiry .btn-primary:hover{background:#000;color:#fff}
+.form-note{color:#333}
+.form-note.error{color:#b42318}
+.form-mailnote{color:#555}
+.form-mailnote a{color:#111;border-bottom-color:rgba(0,0,0,.35)}
+.form-mailnote a:hover{color:#000}
+.field input::placeholder,.field textarea::placeholder{color:#777}
+
+/* 문의 접수 결과 패널 */
+.form-result,.form-success{background:#fff;border-color:rgba(0,0,0,.15)}
+.fs-check{background:#111;color:#fff}
+.fs-list{background:#f5f5f7;border-color:rgba(0,0,0,.12);color:#222}
+.fs-list dt{color:#555}
+.fr-title{color:#111}
+.fr-lead{color:#333}
+.fr-lead strong{color:#111}
+.fr-actions .btn-primary{background:#111;color:#fff}
+.fr-actions .btn-primary:hover{background:#000;color:#fff}
+.fr-text{background:#f5f5f7;border-color:rgba(0,0,0,.12);color:#222}
+.fr-note{color:#555}
+
+/* 상품 CTA */
+.products-cta .btn-primary{background:#111;color:#fff}
+.products-cta .btn-primary:hover{background:#000;color:#fff}
+
+/* 푸터 */
+.f-brand strong{color:#111}
+.f-brand em{color:#555}
+.f-nav a{color:#333}
+.f-nav a:hover{color:#000}
+.footer-info .lab{color:#555}
+.footer-bottom{color:#555}
+.f-legal a{color:#333}
+.f-legal a:hover{color:#000}
+.f-legal a.is-strong{color:#111}
+.draft{border-color:rgba(0,0,0,.3);color:#444}
+
+/* 모바일 플로팅 바: 밝은 바로 반전 */
+.float-bar{background:rgba(255,255,255,.96);border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -10px 24px -18px rgba(0,0,0,.25)}
+.fb-call{background:#f5f5f7;color:#111;border:1px solid rgba(0,0,0,.15)}
+.fb-call .fb-k{color:#555}
+.fb-call strong{color:#111}
+.fb-quote{background:#111;color:#fff}
+.touch .fb-quote,.float-bar .fb-quote:active{background:#000;color:#fff}
